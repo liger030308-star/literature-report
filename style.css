@@ -1,0 +1,313 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+  text-align: center;
+  margin: 0;
+  padding: 40px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+body > p {
+  color: #555;
+}
+
+.book-container {
+  display: grid;
+  grid-template-columns: repeat(5, 180px);
+  gap: 55px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.book {
+  width: 180px;
+  text-decoration: none;
+  color: black;
+  background-color: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.2s;
+}
+
+.book:hover {
+  transform: scale(1.05);
+}
+
+.book img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.book p {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.report {
+  max-width: 800px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: left;
+  line-height: 1.8;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.report p {
+  color: #222;
+  font-size: 16px;
+}
+
+.student-info {
+  display: inline-block;
+  margin-top: 15px;
+  margin-bottom: 10px;
+  padding: 14px 28px;
+  background-color: white;
+  border-radius: 999px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.student-info p {
+  margin: 3px 0;
+  color: #333;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.poem-text {
+  white-space: pre-line;
+  color: #222;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.interview p {
+  margin-bottom: 18px;
+}
+
+.interview strong {
+  color: #111;
+}
+
+/* 2번: 아이를 찾습니다 */
+.report-cover[src*="report2.jpg"] {
+  width: 360px;
+  max-width: 85%;
+  height: auto;
+}
+
+/* 3번: 혼모노 */
+.report-cover[src*="report3.jpg"] {
+  width: 360px;
+  max-width: 85%;
+  height: auto;
+}
+
+/* 6번: 대니 인터뷰 */
+.report-cover[src*="report6.jpg"] {
+  width: 440px;
+  max-width: 90%;
+  height: auto;
+}
+
+/* 사진 크기 재조정 */
+.report-cover[src*="report2.jpg"] {
+  width: 460px;
+  max-width: 90%;
+  height: auto;
+}
+
+.report-cover[src*="report3.jpg"] {
+  width: 460px;
+  max-width: 90%;
+  height: auto;
+}
+
+.report-cover[src*="report6.jpg"] {
+  width: 560px;
+  max-width: 92%;
+  height: auto;
+}
+
+/* 사진 크기 크게 재조정 */
+.report-cover[src*="report2.jpg"] {
+  width: 650px;
+  max-width: 95%;
+  height: auto;
+}
+
+.report-cover[src*="report3.jpg"] {
+  width: 650px;
+  max-width: 95%;
+  height: auto;
+}
+
+.report-cover[src*="report6.jpg"] {
+  width: 760px;
+  max-width: 98%;
+  height: auto;
+}
+
+/* 작품 정보 영역 디자인 */
+.report > p:has(strong) {
+  background-color: #f3f3f3;
+  border-left: 5px solid #555;
+  padding: 10px 14px;
+  margin: 8px 0;
+  border-radius: 6px;
+  line-height: 1.5;
+}
+
+/* 작품 정보와 본문 사이 간격 */
+.report > p:has(strong) + p:not(:has(strong)) {
+  margin-top: 28px;
+}
+
+/* 작품 정보 라벨 */
+.report > p strong {
+  display: inline-block;
+  min-width: 80px;
+  color: #111;
+}
+
+/* 작품 정보 박스: 세 줄을 하나의 박스로 보이게 */
+.report > p:has(strong) {
+  background-color: #f3f3f3;
+  border-left: none;
+  padding: 4px 18px;
+  margin: 0;
+  border-radius: 0;
+  line-height: 1.6;
+}
+
+/* 작품 정보 첫 줄 */
+.report > p:has(strong):first-child {
+  padding-top: 16px;
+  border-radius: 10px 10px 0 0;
+  border-left: 5px solid #555;
+}
+
+/* 작품 정보 마지막 줄 */
+.report > p:has(strong):has(+ p:not(:has(strong))) {
+  padding-bottom: 16px;
+  border-radius: 0 0 10px 10px;
+  border-left: 5px solid #555;
+  margin-bottom: 30px;
+}
+
+/* 작품 정보 중간 줄 */
+.report > p:has(strong):not(:first-child):not(:has(+ p:not(:has(strong)))) {
+  border-left: 5px solid #555;
+}
+
+/* 작품 정보 라벨 */
+.report > p strong {
+  display: inline-block;
+  min-width: 90px;
+  color: #111;
+}
+
+/* 작품 정보 박스 정렬 수정 */
+.report > p:has(strong) {
+  text-align: left;
+  background-color: #f3f3f3;
+  border-left: 5px solid #555;
+  padding: 5px 18px;
+  margin: 0;
+  border-radius: 0;
+  line-height: 1.7;
+}
+
+/* 첫 줄 */
+.report > p:has(strong):first-child {
+  padding-top: 16px;
+  border-radius: 10px 10px 0 0;
+}
+
+/* 마지막 정보 줄 */
+.report > p:has(strong):has(+ p:not(:has(strong))) {
+  padding-bottom: 16px;
+  border-radius: 0 0 10px 10px;
+  margin-bottom: 30px;
+}
+
+/* 라벨 정렬 */
+.report > p strong {
+  display: inline;
+  min-width: 0;
+  margin-right: 6px;
+}
+
+.report-cover[src*="report7.jpg"] {
+  width: 800px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 9번: 카스테라 사진 크기 조정 */
+.report-cover[src*="report9.jpg"] {
+  width: 520px;
+  max-width: 90%;
+  height: auto;
+}
+
+.byline {
+  font-weight: 600;
+  color: #333;
+  margin-top: 25px;
+  margin-bottom: 20px;
+}
+
+/* 메인으로 돌아가기 버튼 */
+body > p:last-child a {
+  display: inline-block;
+  margin: 20px auto 50px auto;
+  padding: 12px 24px;
+  background-color: #333;
+  color: white;
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+body > p:last-child a:hover {
+  background-color: #111;
+  transform: translateY(-2px);
+}
+
+/* 본문 드래그 방지 */
+.report {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* 메인으로 돌아가기 버튼 - 확실한 버전 */
+a[href="../index.html"] {
+  display: inline-block;
+  margin: 24px auto 50px auto;
+  padding: 12px 26px;
+  background-color: #333;
+  color: white !important;
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+a[href="../index.html"]:hover {
+  background-color: #111;
+  transform: translateY(-2px);
+}
